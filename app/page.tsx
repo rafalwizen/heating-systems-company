@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState } from 'react';
+import Image from "next/image";
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -543,34 +544,46 @@ const ServicesPage = () => {
 const ProjectsPage = () => {
   const projects = [
     {
+      id: 1,
       title: "Dom jednorodzinny - Warszawa",
       category: "Instalacja CO + pompa ciepła",
-      description: "Kompleksowa instalacja centralnego ogrzewania z pompą ciepła powietrze-woda oraz ogrzewaniem podłogowym w domu o powierzchni 180m²."
+      description: "Kompleksowa instalacja centralnego ogrzewania z pompą ciepła powietrze-woda oraz ogrzewaniem podłogowym w domu o powierzchni 180m².",
+      imageSrc: "/images/projects/0002.webp",
     },
     {
+      id: 1,
       title: "Budynek biurowy - Kraków",
       category: "Klimatyzacja",
-      description: "Montaż systemu klimatyzacji multi-split w trzypiętrowym budynku biurowym, obsługującym 15 pomieszczeń."
+      description: "Montaż systemu klimatyzacji multi-split w trzypiętrowym budynku biurowym, obsługującym 15 pomieszczeń.",
+      imageSrc: "/images/projects/0004.webp",
     },
     {
+      id: 2,
       title: "Hala produkcyjna - Poznań",
       category: "Instalacja przemysłowa",
-      description: "Projekt i wykonanie instalacji grzewczej dla hali o powierzchni 800m² z wykorzystaniem kotła gazowego i systemu wentylacji."
+      description: "Projekt i wykonanie instalacji grzewczej dla hali o powierzchni 800m² z wykorzystaniem kotła gazowego i systemu wentylacji.",
+      imageSrc: "/images/projects/0005.webp",
     },
     {
+      id: 3,
       title: "Apartamentowiec - Gdańsk",
       category: "System centralny",
-      description: "Modernizacja węzła cieplnego oraz instalacji CO w 40-mieszkaniowym budynku wielorodzinnym."
+      description: "Modernizacja węzła cieplnego oraz instalacji CO w 40-mieszkaniowym budynku wielorodzinnym.",
+      imageSrc: "/images/projects/0006.webp",
     },
     {
+      id: 4,
       title: "Restauracja - Wrocław",
       category: "Klimatyzacja + wentylacja",
-      description: "Kompleksowy system klimatyzacji i wentylacji dla restauracji wraz z wyciągiem kuchennym i rekuperacją."
+      description: "Kompleksowy system klimatyzacji i wentylacji dla restauracji wraz z wyciągiem kuchennym i rekuperacją.",
+      imageSrc: "/images/projects/0007.webp",
     },
     {
+      id: 5,
       title: "Rezydencja - Łódź",
       category: "Instalacja premium",
-      description: "Luksusowa instalacja grzewcza z pompą gruntową, ogrzewaniem podłogowym oraz systemem zarządzania klimatem w inteligentnym domu."
+      description: "Luksusowa instalacja grzewcza z pompą gruntową, ogrzewaniem podłogowym oraz systemem zarządzania klimatem w inteligentnym domu.",
+      imageSrc: "/images/projects/0008.webp",
     }
   ];
 
@@ -588,10 +601,14 @@ const ProjectsPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {projects.map((project, index) => (
                   <div key={index} className="border border-slate-200 rounded-lg overflow-hidden">
-                    <div className="bg-slate-100 h-48 flex items-center justify-center">
-                      <svg className="w-16 h-16 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                      </svg>
+                    <div className="w-full overflow-hidden">
+                      <Image
+                          src={project.imageSrc}
+                          alt={project.title}
+                          width={400}
+                          height={384}
+                          className="object-cover"
+                      />
                     </div>
                     <div className="p-6">
                       <div className="text-sm text-orange-500 font-semibold mb-2">
