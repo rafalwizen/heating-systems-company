@@ -384,18 +384,26 @@ const ServicesPage = () => {
                     </li>
                   </ul>
                 </div>
-                <div className="bg-slate-100 h-64 rounded-lg flex items-center justify-center">
-                  <svg className="w-32 h-32 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
-                  </svg>
+                <div className="border border-slate-200 rounded-lg overflow-hidden">
+                  <Image
+                      src="/images/services/0002.webp"
+                      alt="alt"
+                      width={1024}
+                      height={512}
+                      className="w-5xl h-128 object-cover"
+                  />
                 </div>
               </div>
 
               <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div className="bg-slate-100 h-64 rounded-lg flex items-center justify-center order-2 md:order-1">
-                  <svg className="w-32 h-32 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
-                  </svg>
+                <div className="border border-slate-200 rounded-lg overflow-hidden">
+                  <Image
+                      src="/images/projects/0002.webp"
+                      alt="alt"
+                      width={1024}
+                      height={512}
+                      className="w-5xl h-128 object-cover"
+                  />
                 </div>
                 <div className="order-1 md:order-2">
                   <h2 className="text-3xl font-bold mb-4 text-slate-900">Systemy klimatyzacji</h2>
@@ -448,18 +456,26 @@ const ServicesPage = () => {
                     </li>
                   </ul>
                 </div>
-                <div className="bg-slate-100 h-64 rounded-lg flex items-center justify-center">
-                  <svg className="w-32 h-32 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M13 10V3L4 14h7v7l9-11h-7z" />
-                  </svg>
+                <div className="border border-slate-200 rounded-lg overflow-hidden">
+                  <Image
+                      src="/images/projects/0007.webp"
+                      alt="alt"
+                      width={1024}
+                      height={512}
+                      className="w-5xl h-128 object-cover"
+                  />
                 </div>
               </div>
 
               <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div className="bg-slate-100 h-64 rounded-lg flex items-center justify-center order-2 md:order-1">
-                  <svg className="w-32 h-32 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707" />
-                  </svg>
+                <div className="border border-slate-200 rounded-lg overflow-hidden">
+                  <Image
+                      src="/images/services/0003.webp"
+                      alt="alt"
+                      width={1024}
+                      height={512}
+                      className="w-5xl h-128 object-cover"
+                  />
                 </div>
                 <div className="order-1 md:order-2">
                   <h2 className="text-3xl font-bold mb-4 text-slate-900">Ogrzewanie podłogowe</h2>
@@ -512,11 +528,14 @@ const ServicesPage = () => {
                     </li>
                   </ul>
                 </div>
-                <div className="bg-slate-100 h-64 rounded-lg flex items-center justify-center">
-                  <svg className="w-32 h-32 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
+                <div className="border border-slate-200 rounded-lg overflow-hidden">
+                  <Image
+                      src="/images/services/0001.webp"
+                      alt="alt"
+                      width={1024}
+                      height={512}
+                      className="w-5xl h-128 object-cover"
+                  />
                 </div>
               </div>
             </div>
